@@ -1,3 +1,24 @@
+Select certain words from a List
+
+The executable prompts file location and uses specific words from provided file to construct a sentence.
+
+
+
+Artifact link: https://drive.egovcloud.gov.bd/index.php/s/et5yHj6gEZ9MknW
+
+
+Your objective is to analyse the executable, identify the words it selects, determine their correct order and reconstruct the original sentence.
+
+
+
+Flag format for this challenge is: NCD2026{SHA1(line numbers in correct sequence of the sentence + the sentence)}
+
+
+
+Example: NCD2026{SHA1(1999,500,325+So many books)}
+
+
+
   Analysis Summary
   Disassembling Certain Words.exe with x86_64-w64-mingw32-objdump shows the full pipeline in main (0x401e4f), join_specific_lines (0x401611),
   transformLineNumbers (0x4015b8), and rearrange_words (0x4019fc):
